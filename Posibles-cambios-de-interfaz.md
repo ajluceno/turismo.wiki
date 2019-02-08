@@ -9,3 +9,5 @@ Aquí vamos a describir estas ideas para posibles futuros cambios o mejoras:
 Aquí podemos ver un ejemplo de este cambio:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Web-app.jpg/220px-Web-app.jpg)
+
+Además de esto añadir la opción de poder guardar en favoritos nuestras cards, para una mayor funcionalidad de nuestra aplicación.
