@@ -1,4 +1,4 @@
-En el inicio nos vuestra un menu con tres pestañas (vuelos, hoteles y moneda) en la que tendremos por defecto la pestaña vuelos con todos nuestros vuelos disponibles además de un menu en la esquina lateral izquierda.
+**En el inicio nos vuestra un menu con tres pestañas (vuelos, hoteles y moneda) en la que tendremos por defecto la pestaña vuelos con todos nuestros vuelos disponibles además de un menu en la esquina lateral izquierda.**
 
 Nos permite filtrar por destino, comparando letra por letra el campo destino de nuestra base de datos con el que introducimos, para una busqueda más rapida y eficiente.
 
