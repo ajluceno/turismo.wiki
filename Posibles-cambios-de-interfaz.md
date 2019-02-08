@@ -1,4 +1,5 @@
 **Para la interfaz de nuestra aplicación hemos dudado mucho y hemos pensado muchos cambios.**
+
 Aquí vamos a describir estas ideas para posibles futuros cambios o mejoras:
 1. Teniamos pensado quitar el nombre de nuestras pestañas y dejar solo el icono, ya que en algunos moviles o al cambiar el idioma puede ajustarse demasiado a la pantalla lo que le hace tener un aspecto descuidado, aquí podemos ver una imagen de como quedaria este posible cambio:
 
