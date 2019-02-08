@@ -1,0 +1,10 @@
+**Para la interfaz de nuestra aplicación hemos dudado mucho y hemos pensado muchos cambios.**
+Aquí vamos a describir estas ideas para posibles futuros cambios o mejoras:
+1. Teniamos pensado quitar el nombre de nuestras pestañas y dejar solo el icono, ya que en algunos moviles o al cambiar el idioma puede ajustarse demasiado a la pantalla lo que le hace tener un aspecto descuidado, aquí podemos ver una imagen de como quedaria este posible cambio:
+
+![](https://raw.githubusercontent.com/ajluceno/turismo/master/fotosTurismoApp/posiblesCambios.png)
+
+1. También habiamos pensado en poner el fondo del menu lateral transparente, esto nos da un aspecto mucho más moderno.
+Aquí podemos ver un ejemplo de este cambio:
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Web-app.jpg/220px-Web-app.jpg)
