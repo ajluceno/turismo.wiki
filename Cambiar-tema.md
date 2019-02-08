@@ -13,7 +13,8 @@ Aquí podemos ver los colores de nuestros dos temas:
 ***
 
 
- dark:      
+ dark:
+      
        { themeVariable: '--ion-color-primary', value: '#ffffff'},
        { themeVariable: '--ion-item-color', value: '#FFF'},
        { themeVariable: '--ion-color-text', value: '#FFF'},
