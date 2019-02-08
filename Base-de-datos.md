@@ -1,7 +1,7 @@
-Aquí podemos ver nuestra base de datos de firebase, tendrá 3 colecciones: 
+**Aquí podemos ver nuestra base de datos de firebase, tendrá 3 colecciones: **
 ***
 
-* ###  vuelos: con 5 documentos, cada uno con 7 campos (aerolinea, destino, destinoMa, hora_llegada, hora_salida, origen y precio). 
+* ### vuelos: con 5 documentos, cada uno con 7 campos (aerolinea, destino, destinoMa, hora_llegada, hora_salida, origen y precio). 
 ***
 
 * ###  hoteles: con 5 documentos, cada uno con 7 campos (destino, destinoMa, estrellas, foto, nombre, precioDia y puntuacion).
