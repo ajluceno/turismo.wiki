@@ -5,7 +5,7 @@ Aquí vamos a describir estas ideas para posibles futuros cambios o mejoras:
 
 ![](https://raw.githubusercontent.com/ajluceno/turismo/master/fotosTurismoApp/posiblesCambios.png)
 
-1. También habiamos pensado en poner el fondo del menu lateral transparente, esto nos da un aspecto mucho más moderno.
+1. También habiamos pensado en poner el fondo del menu lateral transparente, esto nos da un aspecto mucho más moderno y además cambiar el ion-searchbar a el menu lateral ya que esto nos daría una interfaz más limpia en nuestro inicio. 
 Aquí podemos ver un ejemplo de este cambio:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Web-app.jpg/220px-Web-app.jpg)
