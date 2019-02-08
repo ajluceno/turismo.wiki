@@ -13,5 +13,6 @@ Aquí podemos ver la estructura de nuestra base de datos, tendrá 3 colecciones:
 
 El campo destino es el que referencia cada una de las tablas, esto es necesario para poder buscar información en diferentes tablas, este campo no suele mostrarse en la aplicación, por seguridad y evitar posibles errores, por lo cual hemos creado otro campo llamado destinoMa que nos mostrará el nombre de los destinos en diferentes idiomas.
 
-
-![](https://raw.githubusercontent.com/ajluceno/turismo/master/fotosTurismoApp/database.png)
+[[https://raw.githubusercontent.com/ajluceno/turismo/master/fotosTurismoApp/database.png]]
+[[https://raw.githubusercontent.com/ajluceno/turismo/master/fotosTurismoApp/database2.png]]
+[[https://raw.githubusercontent.com/ajluceno/turismo/master/fotosTurismoApp/database3.png]]
