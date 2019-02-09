@@ -1,4 +1,4 @@
-**Como podemos ver la aplicación nos permite traducir en 3 idiomas (Español, Inglés y turco).**
+**Como podemos ver la aplicación nos permite traducir en 3 idiomas (Español, Inglés y Turco).**
 
 Nos traduce información tanto de texto en nuestro html ({{"Vuelos" | translate}}) como campos de nuestra base de datos 
 ({{item.destinoMa | translate}}).
