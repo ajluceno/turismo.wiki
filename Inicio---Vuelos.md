@@ -7,3 +7,6 @@ Para la interfaz hemos utilizado un ion-searchbar con el atributo animated que n
 Los campos que nos muestra son: aerolinea, origen, destinoMa, hora_salida, hora_llegada y precio.
 
 ![](https://raw.githubusercontent.com/ajluceno/turismo/master/fotosTurismoApp/inicioVuelos.png)
+
+También podemos actualizar la información de nuestra información a la que tenemos actualmente en la basse de datos, para ello utilizamos un ion-refresher 
+![inicio-refresher](https://raw.githubusercontent.com/ajluceno/turismo/master/fotosTurismoApp/inicioRefresher.png)
