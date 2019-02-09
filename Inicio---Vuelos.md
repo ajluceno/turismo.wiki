@@ -14,7 +14,7 @@ Los campos que nos muestra son: aerolinea, origen, destinoMa, hora_salida, hora_
 ***
 
 
-También podemos actualizar la información de nuestra información a la que tenemos actualmente en la basse de datos, para ello utilizamos un ion-refresher
+También podemos actualizar la información de nuestras cards a la que tenemos actualmente en la base de datos, para ello utilizamos un ion-refresher
 
 ***
 
