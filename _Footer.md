@@ -1,1 +1,0 @@
-Realizado por: Alejandro Monsalve
