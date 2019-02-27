@@ -24,3 +24,13 @@ los siguientes:
 4) Conectividad (3G y/o WIFI).
 
 El lenguaje predeterminado es el español, pero viene traducido en ingles y turco
+
+**INSTALACIÓN**
+
+***
+
+Una vez que se descarga la aplicación en el teléfono, la instalación de la misma se realiza de
+manera automática. Una vez que la aplicación se ha instalado correctamente es preciso ubicar
+el icono ejecutable de la aplicación descargada, para asegurarse que se encuentra instalada
+correctamente (como se muestra en la Figura 1). Para hacer uso de la aplicación WhereUWant,
+sólo es necesario tocar el icono de la aplicación para abrirla y empezar a trabajar con ella.
