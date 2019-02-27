@@ -1,4 +1,9 @@
-En este manual vamos a ver como se usa la aplicación de turismo. Antes de empezar vamos hablar un poco de que va esta app.
+Este manual proporciona los detalles y requerimientos para el uso de la aplicación móvil
+conocida como WhereUWant. La aplicación fue diseñada para la búsqueda de viajes, con los hoteles, vuelos y moneda disponible al país de destino. Antes de empezar vamos hablar un poco de que va esta app.
 
 En la aplicación turismos podremos buscar tanto los hoteles, vuelos y monedas de un lugar determinando donde queramos ir, pero si no tenemos un lugar definido nos saldrán los hoteles, como viajes y monedas mas buscadas y son las que te mostrará para intentar ayudarte tanto a decidirte por un viaje como a concretar ya un viaje con un lugar pensado con anterioridad.
 Dentro de la aplicación tendremos la opción de traducirlo en tres idiomas(ingles, español y turco), y cambiar el tema de modo día a modo noche.
+
+El documento proporciona los detalles y requerimientos para el uso correcto de la aplicación
+móvil, esto con la finalidad de brindar al usuario una herramienta que asegure el uso correcto
+de la aplicación.
