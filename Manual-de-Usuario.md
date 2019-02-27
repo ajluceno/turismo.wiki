@@ -1,3 +1,4 @@
 En este manual vamos a ver como se usa la aplicación de turismo. Antes de empezar vamos hablar un poco de que va esta app.
+
 En la aplicación turismos podremos buscar tanto los hoteles, vuelos y monedas de un lugar determinando donde queramos ir, pero si no tenemos un lugar definido nos saldrán los hoteles, como viajes y monedas mas buscadas y son las que te mostrará para intentar ayudarte tanto a decidirte por un viaje como a concretar ya un viaje con un lugar pensado con anterioridad.
 Dentro de la aplicación tendremos la opción de traducirlo en tres idiomas(ingles, español y turco), y cambiar el tema de modo día a modo noche.
