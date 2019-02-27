@@ -34,3 +34,11 @@ manera automática. Una vez que la aplicación se ha instalado correctamente es 
 el icono ejecutable de la aplicación descargada, para asegurarse que se encuentra instalada
 correctamente (como se muestra en la Figura 1). Para hacer uso de la aplicación WhereUWant,
 sólo es necesario tocar el icono de la aplicación para abrirla y empezar a trabajar con ella.
+
+
+FALTA FOTO AQUÍ
+
+**USO DE LA APLICACIÓN WHEREUWANT**
+
+***
+
