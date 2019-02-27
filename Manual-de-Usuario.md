@@ -11,3 +11,16 @@ Dentro de la aplicación tendremos la opción de traducirlo en tres idiomas(ingl
 El documento proporciona los detalles y requerimientos para el uso correcto de la aplicación
 móvil, esto con la finalidad de brindar al usuario una herramienta que asegure el uso correcto
 de la aplicación.
+
+**REQUERIMIENTOS**
+
+***
+
+Los requerimientos mínimos para que la aplicación WhereUWant funcione correctamente, son
+los siguientes:
+1) Sistema operativo Android (4.1 o mayor).
+2) Procesador de 400 MHz.
+3) Memoria RAM de 256 Mb.
+4) Conectividad (3G y/o WIFI).
+
+El lenguaje predeterminado es el español, pero viene traducido en ingles y turco
