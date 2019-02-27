@@ -1,5 +1,7 @@
 **INTRODUCCIÓN**
 
+***
+
 Este manual proporciona los detalles y requerimientos para el uso de la aplicación móvil
 conocida como WhereUWant. La aplicación fue diseñada para la búsqueda de viajes, con los hoteles, vuelos y moneda disponible al país de destino. Antes de empezar vamos hablar un poco de que va esta app.
 
